@@ -7,12 +7,12 @@ export default function Navbar({ page, setPage }) {
     ["mobile", "Mobile"],
     ["ml", "ML"],
     ["ai-agents", "AI Agents"],
+    ["ecosystem", "Our Ecosystem"],
   ];
 
   return (
     <nav className="nav">
       <div className="nav-container">
-
         <button
           className="logo-text"
           onClick={() => setPage("home")}
@@ -24,16 +24,13 @@ export default function Navbar({ page, setPage }) {
           {navigation.map(([id, label]) => (
             <button
               key={id}
-              className={`nav-button ${
-                page === id ? "active" : ""
-              }`}
+              className={`nav-button ${page === id ? "active" : ""}`}
               onClick={() => setPage(id)}
             >
               {label}
             </button>
           ))}
         </div>
-
       </div>
     </nav>
   );

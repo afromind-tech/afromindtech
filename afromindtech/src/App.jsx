@@ -9,6 +9,7 @@ import Footer from "./components/Footer";
 import Contact from "./components/Contact";
 import FeatureCards from "./components/FeatureCards";
 import PromoAds from "./components/PromoAds";
+import Ecosystem from "./components/Ecosystem";
 
 import "./App.css";
 
@@ -93,6 +94,16 @@ const services = [
 
 const portfolioProjects = [
   {
+    title: "HushRoom",
+    category: "Websites",
+    description:
+      "An independent communication platform built around digital spaces and conversations.",
+    tags: ["Web Application", "Communication", "Independent Product"],
+    image: "/images/portfolio/hushroom.png",
+    url: "https://hush-room-one.vercel.app/",
+  },
+
+  {
     title: "LifeLedger SA",
     category: "SaaS",
     description:
@@ -108,7 +119,7 @@ const portfolioProjects = [
       "A student accommodation platform designed to help students discover, compare and connect with accommodation options.",
     tags: ["React", "Flask", "SQL"],
     image: "/images/portfolio/reshub.png",
-    url: "https://reshub-ten.vercel.app/",
+    url: "https://reshub-101.vercel.app/",
   },
   {
     title: "E-CycleSA",
@@ -511,9 +522,12 @@ export default function App() {
         <Portfolio />
       )}
 
+      {page === "ecosystem" && <Ecosystem />}
+
 
       {page !== "home" &&
-        page !== "portfolio" && (
+        page !== "portfolio" &&
+        page !== "ecosystem" && (
           <main className="page">
 
             <section className="page-header">
